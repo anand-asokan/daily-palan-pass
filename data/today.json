@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-28T23:54:12.581Z",
-  "istDate": "2026-11-29",
+  "generatedAt": "2026-11-30T00:38:36.425Z",
+  "istDate": "2026-11-30",
   "panchang": {
     "tithi": {
-      "ta": "கிருஷ்ண பட்ச சஷ்டி",
-      "en": "Krishna Paksha Shasthi"
+      "ta": "கிருஷ்ண பட்ச சப்தமி",
+      "en": "Krishna Paksha Saptami"
     },
     "nakshatra": {
-      "ta": "பூசம்",
-      "en": "Pushya"
+      "ta": "ஆயில்யம்",
+      "en": "Ashlesha"
     },
     "moonSign": {
       "ta": "கடகம்",
@@ -78,12 +78,12 @@
       "housePosition": 1,
       "isChandrashtama": false,
       "ta": {
-        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் பூசம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
+        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் ஆயில்யம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
         "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
         "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
       },
       "en": {
-        "focus": "With the Moon transiting your Janma Rasi under Pushya, mental clarity and vitality are high. Tackle your top priority before noon.",
+        "focus": "With the Moon transiting your Janma Rasi under Ashlesha, mental clarity and vitality are high. Tackle your top priority before noon.",
         "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
         "habitCue": "Take 3 slow deep breaths before opening work messages."
       }
