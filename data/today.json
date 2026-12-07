@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-06T00:27:28.408Z",
-  "istDate": "2026-12-06",
+  "generatedAt": "2026-12-07T00:32:37.389Z",
+  "istDate": "2026-12-07",
   "panchang": {
     "tithi": {
-      "ta": "கிருஷ்ண பட்ச திரயோதசி",
-      "en": "Krishna Paksha Trayodashi"
+      "ta": "கிருஷ்ண பட்ச சதுர்த்தசி",
+      "en": "Krishna Paksha Chaturdashi"
     },
     "nakshatra": {
-      "ta": "சுவாதி",
-      "en": "Swati"
+      "ta": "விசாகம்",
+      "en": "Vishakha"
     },
     "moonSign": {
-      "ta": "துலாம்",
-      "en": "Libra"
+      "ta": "விருச்சிகம்",
+      "en": "Scorpio"
     }
   },
   "rasis": [
@@ -21,6 +21,24 @@
       "tamilName": "மேஷம்",
       "englishName": "Aries",
       "glyph": "♈",
+      "housePosition": 8,
+      "isChandrashtama": true,
+      "ta": {
+        "focus": "சந்திராஷ்டம நாள்: நிதானமும் எச்சரிக்கையும் மிக அவசியம். புதிய முயற்சிகளைத் தவிர்த்து வழக்கமான தினசரிப் பணிகளில் மட்டும் கவனம் செலுத்துங்கள்.",
+        "caution": "முக்கியமான ஒப்பந்தங்களில் கையெழுத்திடுவதோ, பெரிய நிதி முடிவுகளோ எடுப்பதைத் தவிர்க்கவும். கோபத்தைக் குறைக்கவும்.",
+        "habitCue": "மனதில் பதற்றம் ஏற்படும்போதெல்லாம் கண்களை மூடி 60 விநாடிகள் நிதானமாக மூச்சை கவனியுங்கள்."
+      },
+      "en": {
+        "focus": "Chandrashtama transit: maintain quiet, conservative pacing. Focus on routine responsibilities rather than high-stakes moves.",
+        "caution": "Avoid signing contentious contracts or making major impulse commitments today.",
+        "habitCue": "Whenever rushed, pause for a 60-second breathing cycle and re-verify your steps."
+      }
+    },
+    {
+      "id": "rishabam",
+      "tamilName": "ரிஷபம்",
+      "englishName": "Taurus",
+      "glyph": "♉",
       "housePosition": 7,
       "isChandrashtama": false,
       "ta": {
@@ -35,10 +53,10 @@
       }
     },
     {
-      "id": "rishabam",
-      "tamilName": "ரிஷபம்",
-      "englishName": "Taurus",
-      "glyph": "♉",
+      "id": "mithunam",
+      "tamilName": "மிதுனம்",
+      "englishName": "Gemini",
+      "glyph": "♊",
       "housePosition": 6,
       "isChandrashtama": false,
       "ta": {
@@ -53,10 +71,10 @@
       }
     },
     {
-      "id": "mithunam",
-      "tamilName": "மிதுனம்",
-      "englishName": "Gemini",
-      "glyph": "♊",
+      "id": "kadagam",
+      "tamilName": "கடகம்",
+      "englishName": "Cancer",
+      "glyph": "♋",
       "housePosition": 5,
       "isChandrashtama": false,
       "ta": {
@@ -71,10 +89,10 @@
       }
     },
     {
-      "id": "kadagam",
-      "tamilName": "கடகம்",
-      "englishName": "Cancer",
-      "glyph": "♋",
+      "id": "simmam",
+      "tamilName": "சிம்மம்",
+      "englishName": "Leo",
+      "glyph": "♌",
       "housePosition": 4,
       "isChandrashtama": false,
       "ta": {
@@ -89,10 +107,10 @@
       }
     },
     {
-      "id": "simmam",
-      "tamilName": "சிம்மம்",
-      "englishName": "Leo",
-      "glyph": "♌",
+      "id": "kanni",
+      "tamilName": "கன்னி",
+      "englishName": "Virgo",
+      "glyph": "♍",
       "housePosition": 3,
       "isChandrashtama": false,
       "ta": {
@@ -107,10 +125,10 @@
       }
     },
     {
-      "id": "kanni",
-      "tamilName": "கன்னி",
-      "englishName": "Virgo",
-      "glyph": "♍",
+      "id": "thulam",
+      "tamilName": "துலாம்",
+      "englishName": "Libra",
+      "glyph": "♎",
       "housePosition": 2,
       "isChandrashtama": false,
       "ta": {
@@ -125,28 +143,28 @@
       }
     },
     {
-      "id": "thulam",
-      "tamilName": "துலாம்",
-      "englishName": "Libra",
-      "glyph": "♎",
+      "id": "viruchigam",
+      "tamilName": "விருச்சிகம்",
+      "englishName": "Scorpio",
+      "glyph": "♏",
       "housePosition": 1,
       "isChandrashtama": false,
       "ta": {
-        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் சுவாதி நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
+        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் விசாகம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
         "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
         "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
       },
       "en": {
-        "focus": "With the Moon transiting your Janma Rasi under Swati, mental clarity and vitality are high. Tackle your top priority before noon.",
+        "focus": "With the Moon transiting your Janma Rasi under Vishakha, mental clarity and vitality are high. Tackle your top priority before noon.",
         "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
         "habitCue": "Take 3 slow deep breaths before opening work messages."
       }
     },
     {
-      "id": "viruchigam",
-      "tamilName": "விருச்சிகம்",
-      "englishName": "Scorpio",
-      "glyph": "♏",
+      "id": "dhanusu",
+      "tamilName": "தனுசு",
+      "englishName": "Sagittarius",
+      "glyph": "♐",
       "housePosition": 12,
       "isChandrashtama": false,
       "ta": {
@@ -161,10 +179,10 @@
       }
     },
     {
-      "id": "dhanusu",
-      "tamilName": "தனுசு",
-      "englishName": "Sagittarius",
-      "glyph": "♐",
+      "id": "makaram",
+      "tamilName": "மகரம்",
+      "englishName": "Capricorn",
+      "glyph": "♑",
       "housePosition": 11,
       "isChandrashtama": false,
       "ta": {
@@ -179,10 +197,10 @@
       }
     },
     {
-      "id": "makaram",
-      "tamilName": "மகரம்",
-      "englishName": "Capricorn",
-      "glyph": "♑",
+      "id": "kumbam",
+      "tamilName": "கும்பம்",
+      "englishName": "Aquarius",
+      "glyph": "♒",
       "housePosition": 10,
       "isChandrashtama": false,
       "ta": {
@@ -197,10 +215,10 @@
       }
     },
     {
-      "id": "kumbam",
-      "tamilName": "கும்பம்",
-      "englishName": "Aquarius",
-      "glyph": "♒",
+      "id": "meenam",
+      "tamilName": "மீனம்",
+      "englishName": "Pisces",
+      "glyph": "♓",
       "housePosition": 9,
       "isChandrashtama": false,
       "ta": {
@@ -212,24 +230,6 @@
         "focus": "Perspective widens and fortune favors philosophical clarity. Mentorship and learning bring timely alignment.",
         "caution": "Do not overlook small daily follow-ups while focusing on long-term ideas.",
         "habitCue": "Read 10 minutes of inspiring or educational material today."
-      }
-    },
-    {
-      "id": "meenam",
-      "tamilName": "மீனம்",
-      "englishName": "Pisces",
-      "glyph": "♓",
-      "housePosition": 8,
-      "isChandrashtama": true,
-      "ta": {
-        "focus": "சந்திராஷ்டம நாள்: நிதானமும் எச்சரிக்கையும் மிக அவசியம். புதிய முயற்சிகளைத் தவிர்த்து வழக்கமான தினசரிப் பணிகளில் மட்டும் கவனம் செலுத்துங்கள்.",
-        "caution": "முக்கியமான ஒப்பந்தங்களில் கையெழுத்திடுவதோ, பெரிய நிதி முடிவுகளோ எடுப்பதைத் தவிர்க்கவும். கோபத்தைக் குறைக்கவும்.",
-        "habitCue": "மனதில் பதற்றம் ஏற்படும்போதெல்லாம் கண்களை மூடி 60 விநாடிகள் நிதானமாக மூச்சை கவனியுங்கள்."
-      },
-      "en": {
-        "focus": "Chandrashtama transit: maintain quiet, conservative pacing. Focus on routine responsibilities rather than high-stakes moves.",
-        "caution": "Avoid signing contentious contracts or making major impulse commitments today.",
-        "habitCue": "Whenever rushed, pause for a 60-second breathing cycle and re-verify your steps."
       }
     }
   ]
