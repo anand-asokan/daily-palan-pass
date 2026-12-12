@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-11T09:23:36.627Z",
-  "istDate": "2026-12-11",
+  "generatedAt": "2026-12-12T09:52:18.851Z",
+  "istDate": "2026-12-12",
   "panchang": {
     "tithi": {
       "ta": "சுக்ல பட்ச திருதியை",
       "en": "Shukla Paksha Tritiya"
     },
     "nakshatra": {
-      "ta": "பூராடம்",
-      "en": "Purva Ashadha"
+      "ta": "உத்திராடம்",
+      "en": "Uttara Ashadha"
     },
     "moonSign": {
-      "ta": "தனுசு",
-      "en": "Sagittarius"
+      "ta": "மகரம்",
+      "en": "Capricorn"
     }
   },
   "rasis": [
@@ -21,6 +21,24 @@
       "tamilName": "மேஷம்",
       "englishName": "Aries",
       "glyph": "♈",
+      "housePosition": 10,
+      "isChandrashtama": false,
+      "ta": {
+        "focus": "தொழில் மற்றும் உத்தியோகத்தில் உங்கள் உழைப்புக்குரிய நன்மதிப்பு கிடைக்கும். தலைமைப் பொறுப்பை ஏற்று நேர்த்தியாக வழிநடத்த வேண்டிய நாள்.",
+        "caution": "மற்றவர்களின் வேலையில் அளவுக்கு அதிகமாகத் தலையிடாமல், பொறுப்புகளைப் பிரித்து அளியுங்கள்.",
+        "habitCue": "மாலை 5:00 மணிக்கு இன்றைய உங்கள் மிகச் சிறந்த உழைப்பைக் குறித்து வைத்து சுய திருப்தி அடையுங்கள்."
+      },
+      "en": {
+        "focus": "Professional momentum and visible execution are strongly favored. Your dependability is recognized.",
+        "caution": "Avoid micromanaging others; empower colleagues so you can focus on core objectives.",
+        "habitCue": "Jot down your single most impactful work achievement of the day at 5:00 PM."
+      }
+    },
+    {
+      "id": "rishabam",
+      "tamilName": "ரிஷபம்",
+      "englishName": "Taurus",
+      "glyph": "♉",
       "housePosition": 9,
       "isChandrashtama": false,
       "ta": {
@@ -35,10 +53,10 @@
       }
     },
     {
-      "id": "rishabam",
-      "tamilName": "ரிஷபம்",
-      "englishName": "Taurus",
-      "glyph": "♉",
+      "id": "mithunam",
+      "tamilName": "மிதுனம்",
+      "englishName": "Gemini",
+      "glyph": "♊",
       "housePosition": 8,
       "isChandrashtama": true,
       "ta": {
@@ -53,10 +71,10 @@
       }
     },
     {
-      "id": "mithunam",
-      "tamilName": "மிதுனம்",
-      "englishName": "Gemini",
-      "glyph": "♊",
+      "id": "kadagam",
+      "tamilName": "கடகம்",
+      "englishName": "Cancer",
+      "glyph": "♋",
       "housePosition": 7,
       "isChandrashtama": false,
       "ta": {
@@ -71,10 +89,10 @@
       }
     },
     {
-      "id": "kadagam",
-      "tamilName": "கடகம்",
-      "englishName": "Cancer",
-      "glyph": "♋",
+      "id": "simmam",
+      "tamilName": "சிம்மம்",
+      "englishName": "Leo",
+      "glyph": "♌",
       "housePosition": 6,
       "isChandrashtama": false,
       "ta": {
@@ -89,10 +107,10 @@
       }
     },
     {
-      "id": "simmam",
-      "tamilName": "சிம்மம்",
-      "englishName": "Leo",
-      "glyph": "♌",
+      "id": "kanni",
+      "tamilName": "கன்னி",
+      "englishName": "Virgo",
+      "glyph": "♍",
       "housePosition": 5,
       "isChandrashtama": false,
       "ta": {
@@ -107,10 +125,10 @@
       }
     },
     {
-      "id": "kanni",
-      "tamilName": "கன்னி",
-      "englishName": "Virgo",
-      "glyph": "♍",
+      "id": "thulam",
+      "tamilName": "துலாம்",
+      "englishName": "Libra",
+      "glyph": "♎",
       "housePosition": 4,
       "isChandrashtama": false,
       "ta": {
@@ -125,10 +143,10 @@
       }
     },
     {
-      "id": "thulam",
-      "tamilName": "துலாம்",
-      "englishName": "Libra",
-      "glyph": "♎",
+      "id": "viruchigam",
+      "tamilName": "விருச்சிகம்",
+      "englishName": "Scorpio",
+      "glyph": "♏",
       "housePosition": 3,
       "isChandrashtama": false,
       "ta": {
@@ -143,10 +161,10 @@
       }
     },
     {
-      "id": "viruchigam",
-      "tamilName": "விருச்சிகம்",
-      "englishName": "Scorpio",
-      "glyph": "♏",
+      "id": "dhanusu",
+      "tamilName": "தனுசு",
+      "englishName": "Sagittarius",
+      "glyph": "♐",
       "housePosition": 2,
       "isChandrashtama": false,
       "ta": {
@@ -161,28 +179,28 @@
       }
     },
     {
-      "id": "dhanusu",
-      "tamilName": "தனுசு",
-      "englishName": "Sagittarius",
-      "glyph": "♐",
+      "id": "makaram",
+      "tamilName": "மகரம்",
+      "englishName": "Capricorn",
+      "glyph": "♑",
       "housePosition": 1,
       "isChandrashtama": false,
       "ta": {
-        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் பூராடம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
+        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் உத்திராடம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
         "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
         "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
       },
       "en": {
-        "focus": "With the Moon transiting your Janma Rasi under Purva Ashadha, mental clarity and vitality are high. Tackle your top priority before noon.",
+        "focus": "With the Moon transiting your Janma Rasi under Uttara Ashadha, mental clarity and vitality are high. Tackle your top priority before noon.",
         "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
         "habitCue": "Take 3 slow deep breaths before opening work messages."
       }
     },
     {
-      "id": "makaram",
-      "tamilName": "மகரம்",
-      "englishName": "Capricorn",
-      "glyph": "♑",
+      "id": "kumbam",
+      "tamilName": "கும்பம்",
+      "englishName": "Aquarius",
+      "glyph": "♒",
       "housePosition": 12,
       "isChandrashtama": false,
       "ta": {
@@ -197,10 +215,10 @@
       }
     },
     {
-      "id": "kumbam",
-      "tamilName": "கும்பம்",
-      "englishName": "Aquarius",
-      "glyph": "♒",
+      "id": "meenam",
+      "tamilName": "மீனம்",
+      "englishName": "Pisces",
+      "glyph": "♓",
       "housePosition": 11,
       "isChandrashtama": false,
       "ta": {
@@ -212,24 +230,6 @@
         "focus": "Support from friends and peers brings uplifting energy. Networking sparks timely opportunities.",
         "caution": "Be selective with social commitments so you don't deplete your evening energy.",
         "habitCue": "Reach out to one trusted friend you haven't spoken with recently."
-      }
-    },
-    {
-      "id": "meenam",
-      "tamilName": "மீனம்",
-      "englishName": "Pisces",
-      "glyph": "♓",
-      "housePosition": 10,
-      "isChandrashtama": false,
-      "ta": {
-        "focus": "தொழில் மற்றும் உத்தியோகத்தில் உங்கள் உழைப்புக்குரிய நன்மதிப்பு கிடைக்கும். தலைமைப் பொறுப்பை ஏற்று நேர்த்தியாக வழிநடத்த வேண்டிய நாள்.",
-        "caution": "மற்றவர்களின் வேலையில் அளவுக்கு அதிகமாகத் தலையிடாமல், பொறுப்புகளைப் பிரித்து அளியுங்கள்.",
-        "habitCue": "மாலை 5:00 மணிக்கு இன்றைய உங்கள் மிகச் சிறந்த உழைப்பைக் குறித்து வைத்து சுய திருப்தி அடையுங்கள்."
-      },
-      "en": {
-        "focus": "Professional momentum and visible execution are strongly favored. Your dependability is recognized.",
-        "caution": "Avoid micromanaging others; empower colleagues so you can focus on core objectives.",
-        "habitCue": "Jot down your single most impactful work achievement of the day at 5:00 PM."
       }
     }
   ]
