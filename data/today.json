@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T07:41:46.938Z",
-  "istDate": "2026-12-13",
+  "generatedAt": "2026-12-14T08:11:00.309Z",
+  "istDate": "2026-12-14",
   "panchang": {
     "tithi": {
-      "ta": "சுக்ல பட்ச சதுர்த்தி",
-      "en": "Shukla Paksha Chaturthi"
+      "ta": "சுக்ல பட்ச பஞ்சமி",
+      "en": "Shukla Paksha Panchami"
     },
     "nakshatra": {
-      "ta": "திருவோணம்",
-      "en": "Shravana"
+      "ta": "அவிட்டம்",
+      "en": "Dhanishta"
     },
     "moonSign": {
       "ta": "மகரம்",
@@ -186,12 +186,12 @@
       "housePosition": 1,
       "isChandrashtama": false,
       "ta": {
-        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் திருவோணம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
+        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் அவிட்டம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
         "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
         "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
       },
       "en": {
-        "focus": "With the Moon transiting your Janma Rasi under Shravana, mental clarity and vitality are high. Tackle your top priority before noon.",
+        "focus": "With the Moon transiting your Janma Rasi under Dhanishta, mental clarity and vitality are high. Tackle your top priority before noon.",
         "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
         "habitCue": "Take 3 slow deep breaths before opening work messages."
       }
