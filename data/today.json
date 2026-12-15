@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-14T08:11:00.309Z",
-  "istDate": "2026-12-14",
+  "generatedAt": "2026-12-15T14:19:36.763Z",
+  "istDate": "2026-12-15",
   "panchang": {
     "tithi": {
-      "ta": "சுக்ல பட்ச பஞ்சமி",
-      "en": "Shukla Paksha Panchami"
+      "ta": "சுக்ல பட்ச சஷ்டி",
+      "en": "Shukla Paksha Shasthi"
     },
     "nakshatra": {
-      "ta": "அவிட்டம்",
-      "en": "Dhanishta"
+      "ta": "சதயம்",
+      "en": "Shatabhisha"
     },
     "moonSign": {
-      "ta": "மகரம்",
-      "en": "Capricorn"
+      "ta": "கும்பம்",
+      "en": "Aquarius"
     }
   },
   "rasis": [
@@ -21,6 +21,24 @@
       "tamilName": "மேஷம்",
       "englishName": "Aries",
       "glyph": "♈",
+      "housePosition": 11,
+      "isChandrashtama": false,
+      "ta": {
+        "focus": "நண்பர்கள் மற்றும் நலம் விரும்பிகளின் ஆதரவு மனதிற்கு உற்சாகம் தரும். எதிர்பார்த்த நல்ல செய்தி அல்லது வாய்ப்புகள் தேடி வரக்கூடும்.",
+        "caution": "அதிகப்படியான சமூக சந்திப்புகளால் மாலை நேர ஓய்வை இழந்துவிடாமல் கவனமாக இருங்கள்.",
+        "habitCue": "நீண்ட நாட்களாகப் பேசாத ஒரு நல்ல நண்பருக்கு நலம் விசாரித்து ஒரு குறுஞ்செய்தி அனுப்புங்கள்."
+      },
+      "en": {
+        "focus": "Support from friends and peers brings uplifting energy. Networking sparks timely opportunities.",
+        "caution": "Be selective with social commitments so you don't deplete your evening energy.",
+        "habitCue": "Reach out to one trusted friend you haven't spoken with recently."
+      }
+    },
+    {
+      "id": "rishabam",
+      "tamilName": "ரிஷபம்",
+      "englishName": "Taurus",
+      "glyph": "♉",
       "housePosition": 10,
       "isChandrashtama": false,
       "ta": {
@@ -35,10 +53,10 @@
       }
     },
     {
-      "id": "rishabam",
-      "tamilName": "ரிஷபம்",
-      "englishName": "Taurus",
-      "glyph": "♉",
+      "id": "mithunam",
+      "tamilName": "மிதுனம்",
+      "englishName": "Gemini",
+      "glyph": "♊",
       "housePosition": 9,
       "isChandrashtama": false,
       "ta": {
@@ -53,10 +71,10 @@
       }
     },
     {
-      "id": "mithunam",
-      "tamilName": "மிதுனம்",
-      "englishName": "Gemini",
-      "glyph": "♊",
+      "id": "kadagam",
+      "tamilName": "கடகம்",
+      "englishName": "Cancer",
+      "glyph": "♋",
       "housePosition": 8,
       "isChandrashtama": true,
       "ta": {
@@ -71,10 +89,10 @@
       }
     },
     {
-      "id": "kadagam",
-      "tamilName": "கடகம்",
-      "englishName": "Cancer",
-      "glyph": "♋",
+      "id": "simmam",
+      "tamilName": "சிம்மம்",
+      "englishName": "Leo",
+      "glyph": "♌",
       "housePosition": 7,
       "isChandrashtama": false,
       "ta": {
@@ -89,10 +107,10 @@
       }
     },
     {
-      "id": "simmam",
-      "tamilName": "சிம்மம்",
-      "englishName": "Leo",
-      "glyph": "♌",
+      "id": "kanni",
+      "tamilName": "கன்னி",
+      "englishName": "Virgo",
+      "glyph": "♍",
       "housePosition": 6,
       "isChandrashtama": false,
       "ta": {
@@ -107,10 +125,10 @@
       }
     },
     {
-      "id": "kanni",
-      "tamilName": "கன்னி",
-      "englishName": "Virgo",
-      "glyph": "♍",
+      "id": "thulam",
+      "tamilName": "துலாம்",
+      "englishName": "Libra",
+      "glyph": "♎",
       "housePosition": 5,
       "isChandrashtama": false,
       "ta": {
@@ -125,10 +143,10 @@
       }
     },
     {
-      "id": "thulam",
-      "tamilName": "துலாம்",
-      "englishName": "Libra",
-      "glyph": "♎",
+      "id": "viruchigam",
+      "tamilName": "விருச்சிகம்",
+      "englishName": "Scorpio",
+      "glyph": "♏",
       "housePosition": 4,
       "isChandrashtama": false,
       "ta": {
@@ -143,10 +161,10 @@
       }
     },
     {
-      "id": "viruchigam",
-      "tamilName": "விருச்சிகம்",
-      "englishName": "Scorpio",
-      "glyph": "♏",
+      "id": "dhanusu",
+      "tamilName": "தனுசு",
+      "englishName": "Sagittarius",
+      "glyph": "♐",
       "housePosition": 3,
       "isChandrashtama": false,
       "ta": {
@@ -161,10 +179,10 @@
       }
     },
     {
-      "id": "dhanusu",
-      "tamilName": "தனுசு",
-      "englishName": "Sagittarius",
-      "glyph": "♐",
+      "id": "makaram",
+      "tamilName": "மகரம்",
+      "englishName": "Capricorn",
+      "glyph": "♑",
       "housePosition": 2,
       "isChandrashtama": false,
       "ta": {
@@ -179,28 +197,28 @@
       }
     },
     {
-      "id": "makaram",
-      "tamilName": "மகரம்",
-      "englishName": "Capricorn",
-      "glyph": "♑",
+      "id": "kumbam",
+      "tamilName": "கும்பம்",
+      "englishName": "Aquarius",
+      "glyph": "♒",
       "housePosition": 1,
       "isChandrashtama": false,
       "ta": {
-        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் அவிட்டம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
+        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் சதயம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
         "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
         "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
       },
       "en": {
-        "focus": "With the Moon transiting your Janma Rasi under Dhanishta, mental clarity and vitality are high. Tackle your top priority before noon.",
+        "focus": "With the Moon transiting your Janma Rasi under Shatabhisha, mental clarity and vitality are high. Tackle your top priority before noon.",
         "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
         "habitCue": "Take 3 slow deep breaths before opening work messages."
       }
     },
     {
-      "id": "kumbam",
-      "tamilName": "கும்பம்",
-      "englishName": "Aquarius",
-      "glyph": "♒",
+      "id": "meenam",
+      "tamilName": "மீனம்",
+      "englishName": "Pisces",
+      "glyph": "♓",
       "housePosition": 12,
       "isChandrashtama": false,
       "ta": {
@@ -212,24 +230,6 @@
         "focus": "Quiet contemplation and backend preparations work best. Wrap up loose ends to prepare for a fresh cycle.",
         "caution": "Beware of unplanned expenditures or late-night screen time that drains sleep.",
         "habitCue": "Turn off phone notifications 30 minutes before bed to allow your mind to decompress."
-      }
-    },
-    {
-      "id": "meenam",
-      "tamilName": "மீனம்",
-      "englishName": "Pisces",
-      "glyph": "♓",
-      "housePosition": 11,
-      "isChandrashtama": false,
-      "ta": {
-        "focus": "நண்பர்கள் மற்றும் நலம் விரும்பிகளின் ஆதரவு மனதிற்கு உற்சாகம் தரும். எதிர்பார்த்த நல்ல செய்தி அல்லது வாய்ப்புகள் தேடி வரக்கூடும்.",
-        "caution": "அதிகப்படியான சமூக சந்திப்புகளால் மாலை நேர ஓய்வை இழந்துவிடாமல் கவனமாக இருங்கள்.",
-        "habitCue": "நீண்ட நாட்களாகப் பேசாத ஒரு நல்ல நண்பருக்கு நலம் விசாரித்து ஒரு குறுஞ்செய்தி அனுப்புங்கள்."
-      },
-      "en": {
-        "focus": "Support from friends and peers brings uplifting energy. Networking sparks timely opportunities.",
-        "caution": "Be selective with social commitments so you don't deplete your evening energy.",
-        "habitCue": "Reach out to one trusted friend you haven't spoken with recently."
       }
     }
   ]
