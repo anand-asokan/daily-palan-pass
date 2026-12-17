@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-16T08:46:38.801Z",
-  "istDate": "2026-12-16",
+  "generatedAt": "2026-12-17T00:31:22.115Z",
+  "istDate": "2026-12-17",
   "panchang": {
     "tithi": {
-      "ta": "சுக்ல பட்ச சப்தமி",
-      "en": "Shukla Paksha Saptami"
+      "ta": "சுக்ல பட்ச அஷ்டமி",
+      "en": "Shukla Paksha Ashtami"
     },
     "nakshatra": {
-      "ta": "சதயம்",
-      "en": "Shatabhisha"
+      "ta": "பூரட்டாதி",
+      "en": "Purva Bhadrapada"
     },
     "moonSign": {
-      "ta": "கும்பம்",
-      "en": "Aquarius"
+      "ta": "மீனம்",
+      "en": "Pisces"
     }
   },
   "rasis": [
@@ -21,6 +21,24 @@
       "tamilName": "மேஷம்",
       "englishName": "Aries",
       "glyph": "♈",
+      "housePosition": 12,
+      "isChandrashtama": false,
+      "ta": {
+        "focus": "அமைதியான சிந்தனையும் திட்டமிடலும் நன்மை தரும். தேவையற்ற அலைச்சல்களைத் தவிர்த்து, அடுத்த கட்ட வேலைகளுக்கு உங்களை ஆயத்தப்படுத்துங்கள்.",
+        "caution": "திட்டமிடாத வீண் செலவுகளைத் தவிர்க்கவும்; இரவு அதிக நேரம் விழித்திருப்பதைத் தவிர்க்கவும்.",
+        "habitCue": "தூங்கச் செல்வதற்கு 30 நிமிடங்களுக்கு முன்பே செல்போனை ஒதுக்கி வைத்துவிட்டு ஓய்வெடுங்கள்."
+      },
+      "en": {
+        "focus": "Quiet contemplation and backend preparations work best. Wrap up loose ends to prepare for a fresh cycle.",
+        "caution": "Beware of unplanned expenditures or late-night screen time that drains sleep.",
+        "habitCue": "Turn off phone notifications 30 minutes before bed to allow your mind to decompress."
+      }
+    },
+    {
+      "id": "rishabam",
+      "tamilName": "ரிஷபம்",
+      "englishName": "Taurus",
+      "glyph": "♉",
       "housePosition": 11,
       "isChandrashtama": false,
       "ta": {
@@ -35,10 +53,10 @@
       }
     },
     {
-      "id": "rishabam",
-      "tamilName": "ரிஷபம்",
-      "englishName": "Taurus",
-      "glyph": "♉",
+      "id": "mithunam",
+      "tamilName": "மிதுனம்",
+      "englishName": "Gemini",
+      "glyph": "♊",
       "housePosition": 10,
       "isChandrashtama": false,
       "ta": {
@@ -53,10 +71,10 @@
       }
     },
     {
-      "id": "mithunam",
-      "tamilName": "மிதுனம்",
-      "englishName": "Gemini",
-      "glyph": "♊",
+      "id": "kadagam",
+      "tamilName": "கடகம்",
+      "englishName": "Cancer",
+      "glyph": "♋",
       "housePosition": 9,
       "isChandrashtama": false,
       "ta": {
@@ -71,10 +89,10 @@
       }
     },
     {
-      "id": "kadagam",
-      "tamilName": "கடகம்",
-      "englishName": "Cancer",
-      "glyph": "♋",
+      "id": "simmam",
+      "tamilName": "சிம்மம்",
+      "englishName": "Leo",
+      "glyph": "♌",
       "housePosition": 8,
       "isChandrashtama": true,
       "ta": {
@@ -89,10 +107,10 @@
       }
     },
     {
-      "id": "simmam",
-      "tamilName": "சிம்மம்",
-      "englishName": "Leo",
-      "glyph": "♌",
+      "id": "kanni",
+      "tamilName": "கன்னி",
+      "englishName": "Virgo",
+      "glyph": "♍",
       "housePosition": 7,
       "isChandrashtama": false,
       "ta": {
@@ -107,10 +125,10 @@
       }
     },
     {
-      "id": "kanni",
-      "tamilName": "கன்னி",
-      "englishName": "Virgo",
-      "glyph": "♍",
+      "id": "thulam",
+      "tamilName": "துலாம்",
+      "englishName": "Libra",
+      "glyph": "♎",
       "housePosition": 6,
       "isChandrashtama": false,
       "ta": {
@@ -125,10 +143,10 @@
       }
     },
     {
-      "id": "thulam",
-      "tamilName": "துலாம்",
-      "englishName": "Libra",
-      "glyph": "♎",
+      "id": "viruchigam",
+      "tamilName": "விருச்சிகம்",
+      "englishName": "Scorpio",
+      "glyph": "♏",
       "housePosition": 5,
       "isChandrashtama": false,
       "ta": {
@@ -143,10 +161,10 @@
       }
     },
     {
-      "id": "viruchigam",
-      "tamilName": "விருச்சிகம்",
-      "englishName": "Scorpio",
-      "glyph": "♏",
+      "id": "dhanusu",
+      "tamilName": "தனுசு",
+      "englishName": "Sagittarius",
+      "glyph": "♐",
       "housePosition": 4,
       "isChandrashtama": false,
       "ta": {
@@ -161,10 +179,10 @@
       }
     },
     {
-      "id": "dhanusu",
-      "tamilName": "தனுசு",
-      "englishName": "Sagittarius",
-      "glyph": "♐",
+      "id": "makaram",
+      "tamilName": "மகரம்",
+      "englishName": "Capricorn",
+      "glyph": "♑",
       "housePosition": 3,
       "isChandrashtama": false,
       "ta": {
@@ -179,10 +197,10 @@
       }
     },
     {
-      "id": "makaram",
-      "tamilName": "மகரம்",
-      "englishName": "Capricorn",
-      "glyph": "♑",
+      "id": "kumbam",
+      "tamilName": "கும்பம்",
+      "englishName": "Aquarius",
+      "glyph": "♒",
       "housePosition": 2,
       "isChandrashtama": false,
       "ta": {
@@ -197,39 +215,21 @@
       }
     },
     {
-      "id": "kumbam",
-      "tamilName": "கும்பம்",
-      "englishName": "Aquarius",
-      "glyph": "♒",
-      "housePosition": 1,
-      "isChandrashtama": false,
-      "ta": {
-        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் சதயம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
-        "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
-        "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
-      },
-      "en": {
-        "focus": "With the Moon transiting your Janma Rasi under Shatabhisha, mental clarity and vitality are high. Tackle your top priority before noon.",
-        "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
-        "habitCue": "Take 3 slow deep breaths before opening work messages."
-      }
-    },
-    {
       "id": "meenam",
       "tamilName": "மீனம்",
       "englishName": "Pisces",
       "glyph": "♓",
-      "housePosition": 12,
+      "housePosition": 1,
       "isChandrashtama": false,
       "ta": {
-        "focus": "அமைதியான சிந்தனையும் திட்டமிடலும் நன்மை தரும். தேவையற்ற அலைச்சல்களைத் தவிர்த்து, அடுத்த கட்ட வேலைகளுக்கு உங்களை ஆயத்தப்படுத்துங்கள்.",
-        "caution": "திட்டமிடாத வீண் செலவுகளைத் தவிர்க்கவும்; இரவு அதிக நேரம் விழித்திருப்பதைத் தவிர்க்கவும்.",
-        "habitCue": "தூங்கச் செல்வதற்கு 30 நிமிடங்களுக்கு முன்பே செல்போனை ஒதுக்கி வைத்துவிட்டு ஓய்வெடுங்கள்."
+        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் பூரட்டாதி நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
+        "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
+        "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
       },
       "en": {
-        "focus": "Quiet contemplation and backend preparations work best. Wrap up loose ends to prepare for a fresh cycle.",
-        "caution": "Beware of unplanned expenditures or late-night screen time that drains sleep.",
-        "habitCue": "Turn off phone notifications 30 minutes before bed to allow your mind to decompress."
+        "focus": "With the Moon transiting your Janma Rasi under Purva Bhadrapada, mental clarity and vitality are high. Tackle your top priority before noon.",
+        "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
+        "habitCue": "Take 3 slow deep breaths before opening work messages."
       }
     }
   ]
