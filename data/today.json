@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T22:23:22.679Z",
-  "istDate": "2026-12-18",
+  "generatedAt": "2026-12-18T22:20:00.486Z",
+  "istDate": "2026-12-19",
   "panchang": {
     "tithi": {
-      "ta": "சுக்ல பட்ச நவமி",
-      "en": "Shukla Paksha Navami"
+      "ta": "சுக்ல பட்ச தசமி",
+      "en": "Shukla Paksha Dashami"
     },
     "nakshatra": {
-      "ta": "உத்திரட்டாதி",
-      "en": "Uttara Bhadrapada"
+      "ta": "ரேவதி",
+      "en": "Revati"
     },
     "moonSign": {
       "ta": "மீனம்",
@@ -222,12 +222,12 @@
       "housePosition": 1,
       "isChandrashtama": false,
       "ta": {
-        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் உத்திரட்டாதி நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
+        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் ரேவதி நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
         "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
         "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
       },
       "en": {
-        "focus": "With the Moon transiting your Janma Rasi under Uttara Bhadrapada, mental clarity and vitality are high. Tackle your top priority before noon.",
+        "focus": "With the Moon transiting your Janma Rasi under Revati, mental clarity and vitality are high. Tackle your top priority before noon.",
         "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
         "habitCue": "Take 3 slow deep breaths before opening work messages."
       }
