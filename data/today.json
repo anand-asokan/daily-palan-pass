@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-18T22:20:00.486Z",
-  "istDate": "2026-12-19",
+  "generatedAt": "2026-12-19T21:36:39.441Z",
+  "istDate": "2026-12-20",
   "panchang": {
     "tithi": {
-      "ta": "சுக்ல பட்ச தசமி",
-      "en": "Shukla Paksha Dashami"
+      "ta": "சுக்ல பட்ச ஏகாதசி",
+      "en": "Shukla Paksha Ekadashi"
     },
     "nakshatra": {
-      "ta": "ரேவதி",
-      "en": "Revati"
+      "ta": "அசுவினி",
+      "en": "Ashwini"
     },
     "moonSign": {
-      "ta": "மீனம்",
-      "en": "Pisces"
+      "ta": "மேஷம்",
+      "en": "Aries"
     }
   },
   "rasis": [
@@ -21,6 +21,24 @@
       "tamilName": "மேஷம்",
       "englishName": "Aries",
       "glyph": "♈",
+      "housePosition": 1,
+      "isChandrashtama": false,
+      "ta": {
+        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் அசுவினி நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
+        "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
+        "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
+      },
+      "en": {
+        "focus": "With the Moon transiting your Janma Rasi under Ashwini, mental clarity and vitality are high. Tackle your top priority before noon.",
+        "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
+        "habitCue": "Take 3 slow deep breaths before opening work messages."
+      }
+    },
+    {
+      "id": "rishabam",
+      "tamilName": "ரிஷபம்",
+      "englishName": "Taurus",
+      "glyph": "♉",
       "housePosition": 12,
       "isChandrashtama": false,
       "ta": {
@@ -35,10 +53,10 @@
       }
     },
     {
-      "id": "rishabam",
-      "tamilName": "ரிஷபம்",
-      "englishName": "Taurus",
-      "glyph": "♉",
+      "id": "mithunam",
+      "tamilName": "மிதுனம்",
+      "englishName": "Gemini",
+      "glyph": "♊",
       "housePosition": 11,
       "isChandrashtama": false,
       "ta": {
@@ -53,10 +71,10 @@
       }
     },
     {
-      "id": "mithunam",
-      "tamilName": "மிதுனம்",
-      "englishName": "Gemini",
-      "glyph": "♊",
+      "id": "kadagam",
+      "tamilName": "கடகம்",
+      "englishName": "Cancer",
+      "glyph": "♋",
       "housePosition": 10,
       "isChandrashtama": false,
       "ta": {
@@ -71,10 +89,10 @@
       }
     },
     {
-      "id": "kadagam",
-      "tamilName": "கடகம்",
-      "englishName": "Cancer",
-      "glyph": "♋",
+      "id": "simmam",
+      "tamilName": "சிம்மம்",
+      "englishName": "Leo",
+      "glyph": "♌",
       "housePosition": 9,
       "isChandrashtama": false,
       "ta": {
@@ -89,10 +107,10 @@
       }
     },
     {
-      "id": "simmam",
-      "tamilName": "சிம்மம்",
-      "englishName": "Leo",
-      "glyph": "♌",
+      "id": "kanni",
+      "tamilName": "கன்னி",
+      "englishName": "Virgo",
+      "glyph": "♍",
       "housePosition": 8,
       "isChandrashtama": true,
       "ta": {
@@ -107,10 +125,10 @@
       }
     },
     {
-      "id": "kanni",
-      "tamilName": "கன்னி",
-      "englishName": "Virgo",
-      "glyph": "♍",
+      "id": "thulam",
+      "tamilName": "துலாம்",
+      "englishName": "Libra",
+      "glyph": "♎",
       "housePosition": 7,
       "isChandrashtama": false,
       "ta": {
@@ -125,10 +143,10 @@
       }
     },
     {
-      "id": "thulam",
-      "tamilName": "துலாம்",
-      "englishName": "Libra",
-      "glyph": "♎",
+      "id": "viruchigam",
+      "tamilName": "விருச்சிகம்",
+      "englishName": "Scorpio",
+      "glyph": "♏",
       "housePosition": 6,
       "isChandrashtama": false,
       "ta": {
@@ -143,10 +161,10 @@
       }
     },
     {
-      "id": "viruchigam",
-      "tamilName": "விருச்சிகம்",
-      "englishName": "Scorpio",
-      "glyph": "♏",
+      "id": "dhanusu",
+      "tamilName": "தனுசு",
+      "englishName": "Sagittarius",
+      "glyph": "♐",
       "housePosition": 5,
       "isChandrashtama": false,
       "ta": {
@@ -161,10 +179,10 @@
       }
     },
     {
-      "id": "dhanusu",
-      "tamilName": "தனுசு",
-      "englishName": "Sagittarius",
-      "glyph": "♐",
+      "id": "makaram",
+      "tamilName": "மகரம்",
+      "englishName": "Capricorn",
+      "glyph": "♑",
       "housePosition": 4,
       "isChandrashtama": false,
       "ta": {
@@ -179,10 +197,10 @@
       }
     },
     {
-      "id": "makaram",
-      "tamilName": "மகரம்",
-      "englishName": "Capricorn",
-      "glyph": "♑",
+      "id": "kumbam",
+      "tamilName": "கும்பம்",
+      "englishName": "Aquarius",
+      "glyph": "♒",
       "housePosition": 3,
       "isChandrashtama": false,
       "ta": {
@@ -197,10 +215,10 @@
       }
     },
     {
-      "id": "kumbam",
-      "tamilName": "கும்பம்",
-      "englishName": "Aquarius",
-      "glyph": "♒",
+      "id": "meenam",
+      "tamilName": "மீனம்",
+      "englishName": "Pisces",
+      "glyph": "♓",
       "housePosition": 2,
       "isChandrashtama": false,
       "ta": {
@@ -212,24 +230,6 @@
         "focus": "Financial clarity and calm family discussions are highlighted. Review upcoming commitments with steady attention.",
         "caution": "Resist hasty remarks when discussing household finances.",
         "habitCue": "Jot down today's top 2 priorities on paper before checking phone alerts."
-      }
-    },
-    {
-      "id": "meenam",
-      "tamilName": "மீனம்",
-      "englishName": "Pisces",
-      "glyph": "♓",
-      "housePosition": 1,
-      "isChandrashtama": false,
-      "ta": {
-        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் ரேவதி நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
-        "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
-        "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
-      },
-      "en": {
-        "focus": "With the Moon transiting your Janma Rasi under Revati, mental clarity and vitality are high. Tackle your top priority before noon.",
-        "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
-        "habitCue": "Take 3 slow deep breaths before opening work messages."
       }
     }
   ]
