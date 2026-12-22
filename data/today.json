@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T00:57:40.358Z",
-  "istDate": "2026-12-22",
+  "generatedAt": "2026-12-22T23:27:59.823Z",
+  "istDate": "2026-12-23",
   "panchang": {
     "tithi": {
-      "ta": "சுக்ல பட்ச திரயோதசி",
-      "en": "Shukla Paksha Trayodashi"
+      "ta": "சுக்ல பட்ச பௌர்ணமி",
+      "en": "Shukla Paksha Purnima"
     },
     "nakshatra": {
-      "ta": "ரோகிணி",
-      "en": "Rohini"
+      "ta": "மிருகசீரிஷம்",
+      "en": "Mrigashira"
     },
     "moonSign": {
       "ta": "ரிஷபம்",
@@ -42,12 +42,12 @@
       "housePosition": 1,
       "isChandrashtama": false,
       "ta": {
-        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் ரோகிணி நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
+        "focus": "சந்திரன் உங்கள் ஜென்ம ராசியில் மிருகசீரிஷம் நட்சத்திரத்தில் சஞ்சரிப்பதால் புத்துணர்ச்சியும் ஆற்றலும் கூடும். காலையில் ஒரு முக்கியமான முடிவை எடுத்து முடிப்பது நல்ல தொடக்கமாக அமையும்.",
         "caution": "மதிய வேளையில் அவசரப்பட்டு வாக்குவாதங்களில் ஈடுபட வேண்டாம். வார்த்தைகளில் நிதானம் அவசியம்.",
         "habitCue": "காலை பணியைத் தொடங்கும் முன் 3 முறை ஆழ்ந்த மூச்சுப் பயிற்சி செய்து மனதை அமைதிப்படுத்துங்கள்."
       },
       "en": {
-        "focus": "With the Moon transiting your Janma Rasi under Rohini, mental clarity and vitality are high. Tackle your top priority before noon.",
+        "focus": "With the Moon transiting your Janma Rasi under Mrigashira, mental clarity and vitality are high. Tackle your top priority before noon.",
         "caution": "Avoid hasty reactions or sharp remarks in afternoon meetings.",
         "habitCue": "Take 3 slow deep breaths before opening work messages."
       }
